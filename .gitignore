@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.aistudio/
+.env*
+!.env.example
+
+# Datos locales de velas (pueden contener nombres y deseos personales)
+data/velitas.json
+data/.mysql-initialized

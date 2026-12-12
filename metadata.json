@@ -1,0 +1,6 @@
+{
+  "name": "Noche de Velitas — Camino de Luz",
+  "description": "Experiencia interactiva del 7 de diciembre: personaliza tu vela paso a paso, enciende el camino largo y elévalas para formar un árbol de Navidad iluminado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #090d16;
+    color: #f1f5f9;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono);
+  }
+}
+
+@keyframes flame-flicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-1deg);
+  }
+  25% {
+    transform: scaleY(1.07) scaleX(0.95) rotate(1.5deg);
+  }
+  50% {
+    transform: scaleY(0.96) scaleX(1.03) rotate(-1.5deg);
+  }
+  75% {
+    transform: scaleY(1.05) scaleX(0.97) rotate(1deg);
+  }
+}
+
+@keyframes halo-breathe {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.96;
+    transform: scale(1.08);
+  }
+}
+
+.animate-flame {
+  transform-origin: 50% 85%;
+  animation: flame-flicker 1.9s ease-in-out infinite;
+}
+
+.animate-halo {
+  transform-origin: center;
+  animation: halo-breathe 2.6s ease-in-out infinite;
+}
+
+@keyframes preview-change {
+  from {
+    opacity: 0.35;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-preview-change {
+  animation: preview-change 220ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flame,
+  .animate-halo,
+  .animate-preview-change {
+    animation: none;
+  }
+}
